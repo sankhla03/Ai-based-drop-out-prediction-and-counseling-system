@@ -1,4 +1,6 @@
-# SIH25102 Project
+# Ai-based-drop-out-prediction-and-counseling-system
+
+SIH25102 Project
 
 This project contains a Streamlit dashboard with model training, prediction, and notification features.
 
@@ -12,3 +14,4 @@ This project contains a Streamlit dashboard with model training, prediction, and
 ## Setup
 
 Install dependencies from `requirements.txt` and run the Streamlit app.
+
